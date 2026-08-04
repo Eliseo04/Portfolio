@@ -1,19 +1,6 @@
 {
-  "version": 2,
-  "builds": [
-    { "src": "public/**", "use": "@vercel/static" },
-    { "src": "api/**/*.php", "use": "@vercel/php" }
-  ],
-  "routes": [
-    { "src": "/(.*)", "dest": "/api/index.php" }
-  ],
+  "buildCommand": "npm run build",
   "outputDirectory": "public",
-  "env": {
-    "APP_ENV": "production",
-    "APP_DEBUG": "false",
-    "APP_URL": "https://portfolio-dj1r6hlur-ell-dev.vercel.app",
-    "CACHE_DRIVER": "array",
-    "SESSION_DRIVER": "cookie",
-    "LOG_CHANNEL": "stderr"
-  }
+  "cleanUrls": true,
+  "trailingSlash": false
 }
