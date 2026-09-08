@@ -107,7 +107,7 @@ return [
         'technologies' => ['Laravel', 'MySQL', 'Bootstrap'],
         'description'  => 'Sistem untuk mengelola pengajuan, bimbingan, dan monitoring progres tugas akhir mahasiswa secara digital.',
         'image'        => 'images/projects/project-1.jpg',
-        'github'       => '#',
+        'github'       => 'https://github.com/Eliseo04/GradPath',
       
     ],
     [
