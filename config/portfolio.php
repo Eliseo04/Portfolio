@@ -86,59 +86,43 @@ return [
     ],
 
     'projects' => [
-        [
-            'name'        => 'Sistem Informasi Manajemen Tugas Akhir',
-            'technologies'=> ['Laravel', 'MySQL', 'Bootstrap'],
-            'description' => 'Sistem untuk mengelola pengajuan, bimbingan, dan monitoring progres tugas akhir mahasiswa secara digital.',
-            'image'       => 'images/projects/project-1.jpg',
-            'github'      => '#',
-            'demo'        => '#',
-        ],
-        [
-            'name'        => 'Website E-Commerce',
-            'technologies'=> ['Laravel', 'MySQL', 'Bootstrap'],
-            'description' => 'Platform jual beli online dengan manajemen produk, keranjang belanja, dan sistem transaksi.',
-            'image'       => 'images/projects/project-2.jpg',
-            'github'      => '#',
-            'demo'        => '#',
-        ],
-        [
-            'name'        => 'WhatsApp Blast API',
-            'technologies'=> ['Laravel', 'REST API', 'Fonnte API'],
-            'description' => 'Aplikasi pengiriman pesan WhatsApp massal terintegrasi dengan Fonnte API untuk kebutuhan notifikasi dan promosi.',
-            'image'       => 'images/projects/project-3.jpg',
-            'github'      => 'https://github.com/Eliseo04/WABLAST',
-            'demo'        => '#',
-        ],
-        [
-            'name'        => 'QR Code Ordering System',
-            'technologies'=> ['Laravel', 'MySQL', 'Javascript'],
-            'description' => 'Sistem pemesanan berbasis QR Code untuk restoran/cafe, pelanggan dapat memesan langsung dari meja.',
-            'image'       => 'images/projects/project-4.jpg',
-            'github'      => '#',
-            'demo'        => '#',
-        ],
-        [
-            'name'        => 'Company Profile',
-            'technologies'=> ['Laravel', 'Bootstrap'],
-            'description' => 'Website company profile responsif untuk menampilkan informasi, layanan, dan portofolio perusahaan.',
-            'image'       => 'images/projects/project-5.jpg',
-            'github'      => '#',
-            'demo'        => '#',
-        ],
-        [
-            'name'        => 'Inventory Management System',
-            'technologies'=> ['Laravel', 'MySQL'],
-            'description' => 'Sistem pengelolaan stok barang masuk dan keluar lengkap dengan laporan dan notifikasi stok minimum.',
-            'image'       => 'images/projects/project-6.jpg',
-            'github'      => '#',
-            'demo'        => '#',
-        ],
+    [
+        'name'         => 'WhatsApp Blast API',
+        'technologies' => ['Laravel', 'REST API', 'Fonnte API'],
+        'description'  => 'Aplikasi pengiriman pesan WhatsApp massal terintegrasi dengan Fonnte API untuk kebutuhan notifikasi dan promosi.',
+        'image'        => 'images/projects/project-3.jpg',
+        'github'       => 'https://github.com/Eliseo04/WABLAST',
+        
     ],
+    [
+        'name'         => 'Inventory Management System',
+        'technologies' => ['Laravel', 'MySQL'],
+        'description'  => 'Sistem pengelolaan stok barang masuk dan keluar lengkap dengan laporan dan notifikasi stok minimum.',
+        'image'        => 'images/projects/project-6.jpg',
+        'github'       => 'https://github.com/Eliseo04/TUAI_SO',
+       
+    ],
+    [
+        'name'         => 'Sistem Informasi Manajemen Tugas Akhir',
+        'technologies' => ['Laravel', 'MySQL', 'Bootstrap'],
+        'description'  => 'Sistem untuk mengelola pengajuan, bimbingan, dan monitoring progres tugas akhir mahasiswa secara digital.',
+        'image'        => 'images/projects/project-1.jpg',
+        'github'       => '#',
+      
+    ],
+    [
+        'name'         => 'QR Code Ordering System',
+        'technologies' => ['Laravel', 'MySQL', 'Javascript'],
+        'description'  => 'Sistem pemesanan berbasis QR Code untuk perusahaan/instansi, memungkinkan pelanggan atau pengguna melakukan pemesanan secara langsung dari perangkat masing-masing.',
+        'image'        => 'images/projects/project-4.jpg',
+        'github'       => '#',
+        
+    ],
+],
 
     'certificates' => [
         ['name' => 'English Language Test', 'issuer' => 'Universitas Wiraraja', 'icon' => 'bi-translate'],
-        ['name' => 'Pelatihan Komputer (Excel & Word)', 'issuer' => 'Lembaga Pelatihan', 'icon' => 'bi-file-earmark-spreadsheet'],
+       
         ['name' => 'Komdigi Talent Scholarship', 'issuer' => 'Kementerian Komunikasi dan Digital', 'icon' => 'bi-award'],
         ['name' => 'Generative AI', 'issuer' => 'Codepolitan', 'icon' => 'bi-robot'],
         ['name' => 'Statistika dan Sains Data', 'issuer' => 'Universitas Brawijaya', 'icon' => 'bi-bar-chart'],

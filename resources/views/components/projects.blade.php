@@ -22,14 +22,8 @@
                                     <a href="{{ $project['github'] }}" class="project-icon-btn" aria-label="Lihat kode {{ $project['name'] }} di Github">
                                         <i class="bi bi-github"></i>
                                     </a>
-                                    <a href="{{ $project['demo'] }}" class="project-icon-btn" aria-label="Lihat demo {{ $project['name'] }}">
-                                        <i class="bi bi-box-arrow-up-right"></i>
-                                    </a>
-                                    <button type="button" class="project-icon-btn" data-bs-toggle="modal"
-                                            data-bs-target="#projectModal{{ $loop->index }}"
-                                            aria-label="Detail {{ $project['name'] }}">
-                                        <i class="bi bi-info-circle"></i>
-                                    </button>
+                                    
+                                    
                                 </div>
                             </div>
                         </div>
@@ -66,7 +60,7 @@
                             </div>
                             <div class="modal-footer">
                                 <a href="{{ $project['github'] }}" class="btn btn-hero-outline btn-sm"><i class="bi bi-github"></i> Github</a>
-                                <a href="{{ $project['demo'] }}" class="btn btn-hero-primary btn-sm"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+                               
                             </div>
                         </div>
                     </div>
