@@ -44,13 +44,21 @@ return [
 
     'experiences' => [
         [
-            'company'     => 'Kantor Kalurahan Pleret',
-            'position'    => 'Staff Magang',
-            'period'      => 'Februari 2025 - Mei 2025',
-            'description' => 'Membantu pengelolaan administrasi digital, pengolahan data, serta mendukung proses pengembangan dan pemeliharaan sistem informasi berbasis web.',
-            'icon'        => 'bi-building',
-        ],
+        'icon'        => 'bi-building',
+        'period'      => 'Februari 2025 - Mei 2025',
+        'position'    => 'Staff Magang',
+        'company'     => 'Kantor Kalurahan Pleret',
+        'description' => 'Membantu pengelolaan administrasi digital, pengolahan data, serta mendukung proses pengembangan dan pemeliharaan sistem informasi berbasis web.',
     ],
+    [
+        'icon'        => 'bi-bar-chart-line',
+        'period'      => 'Agustus 2026 - Sekarang',
+        'position'    => 'Research & Data Monitoring Staff',
+        'company'     => 'PT. Polling Center',
+        'description' => 'Memonitor data responden yang masuk melalui spreadsheet secara harian dan memverifikasi status quality control (QC) data. Melakukan follow-up pengiriman link survei kepada responden yang telah lolos verifikasi, serta mendokumentasikan log follow-up untuk keperluan tracking dan pelaporan.',
+    ],
+    
+],
 
     'educations' => [
         [
