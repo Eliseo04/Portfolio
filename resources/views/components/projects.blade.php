@@ -18,8 +18,8 @@
                                  loading="lazy"
                                  onerror="this.src='https://placehold.co/600x400/111827/38BDF8?text={{ urlencode($project['name']) }}'">
                             <div class="project-overlay">
-                                <div class="project-overlay-actions">
-                                    <a href="{{ $project['github'] }}" class="project-icon-btn" aria-label="Lihat kode {{ $project['name'] }} di Github">
+                                <div class="project-overlay-actions" >
+                                    <a href="{{ $project['github'] }}" target= "_blank" class="project-icon-btn" aria-label="Lihat kode {{ $project['name'] }} di Github">
                                         <i class="bi bi-github"></i>
                                     </a>
                                     
@@ -59,7 +59,7 @@
                                 </div>
                             </div>
                             <div class="modal-footer">
-                                <a href="{{ $project['github'] }}" class="btn btn-hero-outline btn-sm"><i class="bi bi-github"></i> Github</a>
+                                <a href="{{ $project['github'] }}" target= "_blank" class="btn btn-hero-outline btn-sm"><i class="bi bi-github"></i> Github</a>
                                
                             </div>
                         </div>

@@ -11,7 +11,7 @@
 return [
 
     'profile' => [
-        'name'        => 'MOH. EKA ARDIANSYAH',
+        'name'        => 'EKA ARDIANSYAH',
         'greeting'    => 'Halo, Saya',
         'roles'       => [
             'Web Developer',

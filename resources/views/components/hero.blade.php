@@ -15,7 +15,8 @@
                 </h1>
 
                 <h2 class="hero-typed" data-aos="fade-up" data-aos-delay="200">
-                    <span id="typedRoles" data-roles='@json($profile["roles"])'></span><span class="typed-cursor">|</span>
+                    <span id="typedRoles" data-roles='@json($profile['roles'])'></span><span
+                        class="typed-cursor">|</span>
                 </h2>
 
                 <p class="hero-desc" data-aos="fade-up" data-aos-delay="300">
@@ -23,8 +24,9 @@
                 </p>
 
                 <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
-                    <a href="{{ route('cv.download') }}" class="btn btn-hero-primary magnetic">
-                        <i class="bi bi-download"></i> Download CV
+                    <a href="{{ asset('files/CV-Moh-Eka-Ardiansyah.pdf') }}" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-hero-primary magnetic">
+                        <i class="bi bi-eye"></i> View CV
                     </a>
                     <a href="#contact" class="btn btn-hero-outline">
                         <i class="bi bi-chat-dots"></i> Hubungi Saya
@@ -38,12 +40,9 @@
             <div class="col-lg-5 order-1 order-lg-2 text-center">
                 <div class="hero-photo-wrap" data-aos="zoom-in" data-aos-delay="150">
                     <div class="hero-photo-ring"></div>
-                    <img src="{{ asset($profile['photo']) }}"
-                         alt="Foto profil {{ $profile['name'] }}"
-                         class="hero-photo"
-                         width="360" height="360"
-                         loading="eager"
-                         onerror="this.src='https://ui-avatars.com/api/?name=Eka+Ardiansyah&background=3B82F6&color=fff&size=360&bold=true'">
+                    <img src="{{ asset($profile['photo']) }}" alt="Foto profil {{ $profile['name'] }}"
+                        class="hero-photo" width="360" height="360" loading="eager"
+                        onerror="this.src='https://ui-avatars.com/api/?name=Eka+Ardiansyah&background=3B82F6&color=fff&size=360&bold=true'">
                 </div>
             </div>
         </div>

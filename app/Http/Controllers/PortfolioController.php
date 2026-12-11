@@ -72,14 +72,19 @@ class PortfolioController extends Controller
     /**
      * Download file CV.
      */
-    public function downloadCv()
-    {
-        $path = public_path(config('portfolio.profile.cv_file'));
+    
+public function downloadCv()
+{
+    $path = public_path(config('portfolio.profile.cv_file'));
 
-        if (! file_exists($path)) {
-            abort(404, 'File CV belum tersedia.');
-        }
-
-        return response()->download($path, 'CV-Moh-Eka-Ardiansyah.pdf');
+    if (! file_exists($path)) {
+        abort(404, 'File CV belum tersedia.');
     }
+
+    return response()->file($path, [
+        'Content-Type' => 'application/pdf',
+        'Content-Disposition' => 'inline; filename="CV-Moh-Eka-Ardiansyah.pdf"',
+    ]);
+}
+
 }
